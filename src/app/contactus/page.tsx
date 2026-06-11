@@ -176,8 +176,8 @@ export default function ContactPage() {
             <img
               src="https://storage.googleapis.com/storage.magicpath.ai/user/412806506518560768/figma-assets/053a52e0-4e96-400f-a809-04e4b2d4cc3e.svg"
               alt="Decorative"
-              className="hide-tablet"
-              style={{ position: 'absolute', left: '548px', bottom: '0px', width: '100px' }}
+              className="hide-mobile"
+              style={{ position: 'absolute', right: '0px', bottom: '0px', width: 'clamp(60px, 6vw, 100px)' }}
             />
           </div>
         </div>
